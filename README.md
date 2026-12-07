@@ -2,6 +2,10 @@
 
 Analysis of 5,000 digital payment transactions to find payment failure and fraud patterns.
 
+## Dashboard
+<img width="2240" height="1264" alt="fintech_transaction_analytics_linkedin_thumbnail_final (1)" src="https://github.com/user-attachments/assets/5c58940c-3b28-4797-ab1f-5636fe6fbe93" />
+
+
 ## Business questions
 1. How are failure rates different across payment methods?
 2. When does fraud happen?
